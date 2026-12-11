@@ -25,3 +25,4 @@ models/
 
 # .md documents
 *.md
+!README.md
