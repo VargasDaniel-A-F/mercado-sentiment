@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Data
+data/*
+!data/.gitkeep
+
+# Models
+models/
+*.pt
+*.pth
+*.onnx
+
+# .md documents
+*.md
